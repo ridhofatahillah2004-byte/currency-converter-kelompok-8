@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0f766e">
+  <meta name="description" content="Currency Converter Kelompok 8 — konversi 10 mata uang dengan rate real-time.">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Converter">
+  <title>Currency Converter</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <header>Currency Converter</header>
+
+    <main>
+      <!-- Kotak 1: mata uang asal -->
+      <div class="box">
+        <div class="row">
+          <img id="flagFrom" alt="">
+          <select id="from" aria-label="Mata uang asal"></select>
+        </div>
+        <input type="number" id="amount" value="100" inputmode="decimal" aria-label="Jumlah">
+      </div>
+
+      <!-- Tombol tukar -->
+      <button id="swap" aria-label="Tukar mata uang">⇅</button>
+
+      <!-- Kotak 2: mata uang tujuan -->
+      <div class="box">
+        <div class="row">
+          <img id="flagTo" alt="">
+          <select id="to" aria-label="Mata uang tujuan"></select>
+        </div>
+        <div id="result">-</div>
+      </div>
+
+      <!-- Info rate -->
+      <p id="rate">-</p>
+      <p id="status"></p>
+      <button id="refresh">Perbarui rate</button>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
